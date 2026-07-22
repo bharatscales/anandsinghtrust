@@ -329,6 +329,101 @@ a.top-bar__item:hover {
     color: var(--orange-bright);
 }
 
+/* Privacy policy page header */
+.hero--policy {
+    background: var(--navy);
+    color: #e8eef5;
+    padding: 36px 24px 28px;
+    border-bottom: 1px solid rgba(144, 202, 249, 0.2);
+}
+
+.hero--policy__inner {
+    max-width: 960px;
+    margin: 0 auto;
+}
+
+.hero--policy h1 {
+    margin: 0 0 8px;
+    font-size: clamp(1.5rem, 3.5vw, 2rem);
+    font-weight: 600;
+    color: #f5f8fc;
+    letter-spacing: 0.01em;
+}
+
+.hero--policy__org {
+    margin: 0;
+    font-size: 1rem;
+    font-weight: 400;
+    color: #90caf9;
+    line-height: 1.45;
+}
+
+/* Privacy hub */
+.privacy-hub {
+    padding: 48px 24px 72px;
+}
+
+.privacy-hub__inner {
+    max-width: 960px;
+    margin: 0 auto;
+}
+
+.privacy-hub__intro {
+    margin: 0 0 32px;
+    color: #555;
+    font-size: 15px;
+    line-height: 1.7;
+    max-width: 52ch;
+}
+
+.privacy-hub__list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.privacy-hub__link {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 22px 24px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+    border-left: 4px solid var(--blue);
+    text-decoration: none;
+    color: inherit;
+    transition: transform 0.15s, box-shadow 0.15s;
+}
+
+.privacy-hub__link:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 28px rgba(13, 71, 161, 0.16);
+}
+
+.privacy-hub__link strong {
+    display: block;
+    color: var(--blue-dark);
+    font-size: 1.05rem;
+    margin-bottom: 4px;
+}
+
+.privacy-hub__link span {
+    display: block;
+    color: #607d8b;
+    font-size: 13px;
+}
+
+.privacy-hub__link i {
+    color: var(--blue);
+    font-size: 18px;
+    flex-shrink: 0;
+}
+
 /* Privacy policy */
 .policy-doc {
     background: #fff;
@@ -1088,8 +1183,8 @@ a.top-bar__item:hover {
     margin: 0 auto;
     padding: 56px 24px 40px;
     display: grid;
-    grid-template-columns: 1.4fr 0.8fr 1.1fr;
-    gap: 40px 48px;
+    grid-template-columns: 1.4fr 0.75fr 0.9fr 1.1fr;
+    gap: 40px 32px;
 }
 
 .site-footer__logo {
