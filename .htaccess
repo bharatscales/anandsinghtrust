@@ -1,0 +1,7 @@
+DirectoryIndex index.html
+
+RewriteEngine On
+
+# Force clean URLs: redirect .../index.html -> .../
+RewriteCond %{THE_REQUEST} \s/+(.*/)?index\.html[\s?] [NC]
+RewriteRule ^(.*/)?index\.html$ /$1 [R=301,L]
